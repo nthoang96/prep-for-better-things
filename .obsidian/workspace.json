@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "temporary/Interview.md",
+                "file": "designed-to-scale/01 - Foundations/Lesson 3 - Napkin Math.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Interview"
+              "title": "Lesson 3 - Napkin Math"
             }
           }
         ]
@@ -41,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -193,6 +195,13 @@
   },
   "active": "4b6df08d3676966d",
   "lastOpenFiles": [
+    "designed-to-scale/01 - Foundations/Lesson 2 - Latency and Throughput.md",
+    "designed-to-scale/01 - Foundations/Lesson 3 - Napkin Math.md",
+    "designed-to-scale/01 - Foundations/Lesson 1 - How a Request Travels.md",
+    "foundations/Lesson 2 - Latency and Throughput.md",
+    "designed-to-scale/01 - Foundations",
+    "designed-to-scale",
+    "foundations/Lesson 1 - How a Request Travels.md",
     "foundations/Networking.md",
     "temporary/Interview.md",
     "temporary",
@@ -219,8 +228,6 @@
     "assets/foundations",
     "assets",
     "ddia",
-    "foundations",
-    "README.md",
-    "bytebytego"
+    "README.md"
   ]
 }
