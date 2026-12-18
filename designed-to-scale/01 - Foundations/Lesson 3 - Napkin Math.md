@@ -122,4 +122,4 @@ flowchart LR
 ## Related
 - Previous: [[Lesson 2 - Latency and Throughput]]
 - [[Lesson 1 - How a Request Travels]]
-- Next module (02): **Vertical vs Horizontal Scaling**, about what to do when the numbers say one machine won't do.
+- Next module (02): [[Lesson 1 - Vertical vs Horizontal Scaling|Vertical vs Horizontal Scaling]], about what to do when the numbers say one machine won't do.

@@ -6,6 +6,7 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "LiWorkflow",
       "LiSquirrel",
       "LiFileStack",
       "LiBrain",
@@ -35,6 +36,5 @@
   },
   "foundations/Networking.md": "LiNetwork",
   "ai": "LiBrain",
-  "assets": "LiFileStack",
-  "temporary": "LiSquirrel"
+  "assets": "LiFileStack"
 }
